@@ -20,36 +20,27 @@ export default function Services() {
       <div className="container px-4 md:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service) => (
-            <Card key={service.id} className="group hover:shadow-lg transition-all duration-300 border-border/60">
-              <CardHeader>
-                <div className="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
-                  <service.icon className="h-6 w-6 text-primary group-hover:text-white transition-colors duration-300" />
-                </div>
-                <CardTitle className="text-xl font-bold font-heading">{service.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <CardDescription className="text-base mb-6">
-                  {service.description}
-                </CardDescription>
-                <ul className="space-y-2 mb-6 text-sm text-muted-foreground">
-                  <li className="flex items-center gap-2">
-                    <div className="w-1 h-1 rounded-full bg-accent" />
-                    Expert Diagnosis
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <div className="w-1 h-1 rounded-full bg-accent" />
-                    Professional Repair
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <div className="w-1 h-1 rounded-full bg-accent" />
-                    Quality Parts
-                  </li>
-                </ul>
-                <Button className="w-full group-hover:bg-primary group-hover:text-white transition-colors" variant="outline">
-                  Schedule Service
-                </Button>
-              </CardContent>
-            </Card>
+            <Link key={service.id} href={service.href}>
+              <a className="block h-full group">
+                <Card className="h-full border-border/60 hover:shadow-lg transition-all duration-300 hover:border-accent/50 overflow-hidden">
+                  <div className="h-1 bg-transparent group-hover:bg-accent transition-colors duration-300" />
+                  <CardHeader>
+                    <div className="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                      <service.icon className="h-6 w-6 text-primary group-hover:text-white transition-colors duration-300" />
+                    </div>
+                    <CardTitle className="text-xl font-bold font-heading group-hover:text-primary transition-colors">{service.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <CardDescription className="text-base mb-6 line-clamp-2">
+                      {service.description}
+                    </CardDescription>
+                    <div className="flex items-center text-accent font-semibold text-sm mt-auto">
+                      View Details <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                    </div>
+                  </CardContent>
+                </Card>
+              </a>
+            </Link>
           ))}
         </div>
       </div>

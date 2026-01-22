@@ -6,7 +6,9 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Layout from "@/components/layout";
 import Home from "@/pages/home";
 import Services from "@/pages/services";
+import ServiceDetail from "@/pages/service-detail"; // Import detail page
 import Areas from "@/pages/areas";
+import AreaDetail from "@/pages/area-detail"; // Import area detail page
 import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
 
@@ -15,8 +17,13 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/services" component={Services} />
-      <Route path="/services/:id" component={Services} /> 
+      {/* Specific route for service details */}
+      <Route path="/services/:id" component={ServiceDetail} /> 
+      
       <Route path="/areas" component={Areas} />
+      {/* Specific route for area details */}
+      <Route path="/areas/:city" component={AreaDetail} />
+
       <Route path="/about" component={Home} /> 
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />

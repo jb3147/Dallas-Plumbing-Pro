@@ -34,8 +34,8 @@ export default function Areas() {
             
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mb-8">
               {areas.map((area) => (
-                <Link key={area} href={`/areas`}>
-                  <a className="flex items-center gap-2 p-3 rounded-lg border border-border hover:border-accent hover:bg-accent/5 transition-colors group">
+                <Link key={area} href={`/areas/${area}`}>
+                  <a className="flex items-center gap-2 p-3 rounded-lg border border-border hover:border-accent hover:bg-accent/5 transition-colors group cursor-pointer">
                     <MapPin className="h-4 w-4 text-accent" />
                     <span className="font-medium text-sm group-hover:text-primary transition-colors">{area}</span>
                   </a>
