@@ -26,9 +26,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <span>24/7 Emergency Service Available</span>
         </span>
         <div className="flex items-center gap-4 justify-center w-full md:w-auto">
-          <a href="tel:555-123-4567" className="flex items-center gap-2 hover:text-accent transition-colors">
+          <a href="tel:877-409-6169" className="flex items-center gap-2 hover:text-accent transition-colors">
             <Phone className="h-4 w-4 fill-current" />
-            <span className="font-bold">(214) 555-0123</span>
+            <span className="font-bold">(877) 409-6169</span>
           </a>
           <span className="hidden sm:inline text-muted-foreground">|</span>
           <span className="hidden sm:inline">Serving Dallas & Surrounding Areas</span>
@@ -112,7 +112,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 ))}
                 <Button className="mt-4 bg-accent hover:bg-accent/90 w-full" size="lg">
                   <Phone className="mr-2 h-4 w-4" />
-                  Call Now: (214) 555-0123
+                  Call Now: (877) 409-6169
                 </Button>
               </nav>
             </SheetContent>
@@ -204,8 +204,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </div>
                 <div className="flex items-center gap-3">
                   <Phone className="h-5 w-5 text-accent shrink-0" />
-                  <a href="tel:214-555-0123" className="text-lg font-bold hover:text-white transition-colors">
-                    (214) 555-0123
+                  <a href="tel:877-409-6169" className="text-lg font-bold hover:text-white transition-colors">
+                    (877) 409-6169
                   </a>
                 </div>
                 <div className="flex items-start gap-3">

@@ -48,7 +48,7 @@ export default function Areas() {
               <p className="text-sm text-muted-foreground mb-4">
                 We are constantly expanding. Call us to verify if we service your specific address.
               </p>
-              <a href="tel:214-555-0123" className="text-accent font-bold hover:underline inline-flex items-center text-sm">
+              <a href="tel:877-409-6169" className="text-accent font-bold hover:underline inline-flex items-center text-sm">
                 Check availability now <ArrowRight className="ml-1 h-4 w-4" />
               </a>
             </div>

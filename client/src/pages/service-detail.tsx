@@ -42,7 +42,7 @@ export default function ServiceDetail() {
                    </div>
                    <div>
                      <div className="text-sm text-muted-foreground font-bold uppercase tracking-wide">Need Help Now?</div>
-                     <div className="text-xl font-black text-primary">(214) 555-0123</div>
+                     <div className="text-xl font-black text-primary">(877) 409-6169</div>
                    </div>
                  </div>
                  <Button className="w-full font-bold" size="lg">Schedule Service</Button>
@@ -126,7 +126,7 @@ export default function ServiceDetail() {
              <p className="text-muted-foreground">Schedule your {service.title.toLowerCase()} service today.</p>
            </div>
            <div className="flex gap-4">
-              <a href="tel:214-555-0123">
+              <a href="tel:877-409-6169">
                 <Button size="lg" className="font-bold px-8">Call Now</Button>
               </a>
               <Link href="/contact">

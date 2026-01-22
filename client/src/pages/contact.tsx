@@ -77,7 +77,7 @@ export default function Contact() {
                       <FormItem>
                         <FormLabel>Phone Number</FormLabel>
                         <FormControl>
-                          <Input placeholder="(555) 123-4567" {...field} />
+                          <Input placeholder="(877) 409-6169" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -161,8 +161,8 @@ export default function Contact() {
                 <div>
                   <h4 className="font-bold text-lg mb-1">Phone</h4>
                   <p className="text-white/70 mb-2">24/7 Emergency Service</p>
-                  <a href="tel:214-555-0123" className="text-xl font-black hover:text-accent transition-colors">
-                    (214) 555-0123
+                  <a href="tel:877-409-6169" className="text-xl font-black hover:text-accent transition-colors">
+                    (877) 409-6169
                   </a>
                 </div>
               </div>

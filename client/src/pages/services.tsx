@@ -58,10 +58,10 @@ export default function Services() {
                 Contact Us
               </Button>
             </Link>
-            <a href="tel:214-555-0123">
+            <a href="tel:877-409-6169">
               <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white/10 h-12 px-8">
                 <Phone className="mr-2 h-4 w-4" />
-                (214) 555-0123
+                (877) 409-6169
               </Button>
             </a>
           </div>

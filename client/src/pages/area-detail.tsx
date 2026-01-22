@@ -34,10 +34,10 @@ export default function AreaDetail() {
             Dallas Plumbing Pros provides fast, reliable plumbing services to homeowners and businesses throughout the {cityName} area. Available 24/7.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:214-555-0123">
+            <a href="tel:877-409-6169">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-12 px-8 shadow-lg">
                 <Phone className="mr-2 h-4 w-4" />
-                (214) 555-0123
+                (877) 409-6169
               </Button>
             </a>
             <Link href="/contact">
