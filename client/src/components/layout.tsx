@@ -110,10 +110,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                     </a>
                   </Link>
                 ))}
-                <Button className="mt-4 bg-accent hover:bg-accent/90 w-full" size="lg">
-                  <Phone className="mr-2 h-4 w-4" />
-                  Call Now: (877) 409-6169
-                </Button>
+                <a href="tel:877-409-6169">
+                  <Button className="mt-4 bg-accent hover:bg-accent/90 w-full" size="lg">
+                    <Phone className="mr-2 h-4 w-4" />
+                    Call Now: (877) 409-6169
+                  </Button>
+                </a>
               </nav>
             </SheetContent>
           </Sheet>

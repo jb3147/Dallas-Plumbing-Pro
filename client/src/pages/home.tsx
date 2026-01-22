@@ -38,10 +38,12 @@ export default function Home() {
               From emergency repairs to full installations, we are Dallas's most trusted plumbing team. 24/7 service with upfront pricing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="xl" className="bg-accent hover:bg-accent/90 text-white font-bold text-lg h-14 px-8 shadow-xl">
-                <Phone className="mr-2 h-5 w-5" />
-                (877) 409-6169
-              </Button>
+              <a href="tel:877-409-6169">
+                <Button size="xl" className="bg-accent hover:bg-accent/90 text-white font-bold text-lg h-14 px-8 shadow-xl">
+                  <Phone className="mr-2 h-5 w-5" />
+                  (877) 409-6169
+                </Button>
+              </a>
               <Button size="xl" variant="outline" className="bg-white/10 hover:bg-white/20 border-white/40 text-white backdrop-blur-sm font-bold text-lg h-14 px-8">
                 Request Service
               </Button>
@@ -142,10 +144,12 @@ export default function Home() {
               <p className="text-white/80 text-lg max-w-xl">Don't let a leak become a flood. Our emergency team is on standby 24/7 to help protect your home.</p>
             </div>
             <div className="shrink-0">
-              <Button size="xl" className="bg-accent hover:bg-accent/90 text-white font-bold text-xl px-10 h-16 shadow-2xl animate-pulse-slow">
-                <Phone className="mr-3 h-6 w-6" />
-                Call (877) 409-6169
-              </Button>
+              <a href="tel:877-409-6169">
+                <Button size="xl" className="bg-accent hover:bg-accent/90 text-white font-bold text-xl px-10 h-16 shadow-2xl animate-pulse-slow">
+                  <Phone className="mr-3 h-6 w-6" />
+                  Call (877) 409-6169
+                </Button>
+              </a>
               <p className="text-white/60 text-center mt-3 text-sm font-medium">Average response time: &lt; 60 mins</p>
             </div>
           </div>
