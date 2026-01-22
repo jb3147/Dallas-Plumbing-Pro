@@ -9,6 +9,7 @@ import Services from "@/pages/services";
 import ServiceDetail from "@/pages/service-detail"; // Import detail page
 import Areas from "@/pages/areas";
 import AreaDetail from "@/pages/area-detail"; // Import area detail page
+import AreaServiceDetail from "@/pages/area-service-detail"; // Import area-service detail page
 import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
 
@@ -23,6 +24,8 @@ function Router() {
       <Route path="/areas" component={Areas} />
       {/* Specific route for area details */}
       <Route path="/areas/:city" component={AreaDetail} />
+      {/* Specific route for area-service details (e.g., Plano Drain Cleaning) */}
+      <Route path="/areas/:city/:service_id" component={AreaServiceDetail} />
 
       <Route path="/about" component={Home} /> 
       <Route path="/contact" component={Contact} />

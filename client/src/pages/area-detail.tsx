@@ -1,7 +1,7 @@
 import { useRoute, Link } from "wouter";
-import { areas } from "@/lib/data";
+import { areas, services } from "@/lib/data";
 import { Button } from "@/components/ui/button";
-import { MapPin, Phone, Shield, Clock, CheckCircle2 } from "lucide-react";
+import { MapPin, Phone, Shield, Clock, CheckCircle2, ArrowRight } from "lucide-react";
 import NotFound from "@/pages/not-found";
 
 export default function AreaDetail() {
@@ -103,19 +103,13 @@ export default function AreaDetail() {
           <h2 className="text-2xl md:text-3xl font-heading font-bold text-center mb-12">Services We Offer in {cityName}</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-             {/* We can reuse some service cards here or make a simpler list */}
-             {[
-               "Emergency Plumbing Repair",
-               "Water Heater Installation", 
-               "Drain Cleaning & Unclogging",
-               "Leak Detection Services",
-               "Sewer Line Repair",
-               "Commercial Plumbing"
-             ].map((item, i) => (
-               <div key={i} className="bg-white p-6 rounded-xl shadow-sm border border-border hover:border-accent transition-colors flex items-center gap-4">
-                 <CheckCircle2 className="h-5 w-5 text-green-500 shrink-0" />
-                 <span className="font-bold text-primary/80">{item}</span>
-               </div>
+             {services.map((service) => (
+               <Link key={service.id} href={`/areas/${cityName}/${service.id}`}>
+                 <a className="bg-white p-6 rounded-xl shadow-sm border border-border hover:border-accent transition-colors flex items-center gap-4 group cursor-pointer">
+                   <CheckCircle2 className="h-5 w-5 text-green-500 shrink-0 group-hover:text-accent transition-colors" />
+                   <span className="font-bold text-primary/80 group-hover:text-primary transition-colors">{service.title} in {cityName}</span>
+                 </a>
+               </Link>
              ))}
           </div>
         </div>
