@@ -14,6 +14,7 @@ export const services = [
       "Water damage mitigation advice"
     ],
     icon: Clock,
+    image: "/assets/hero-plumber.jpg",
     href: "/services/emergency"
   },
   {
@@ -29,6 +30,7 @@ export const services = [
       "Preventative maintenance plans"
     ],
     icon: Droplets,
+    image: "/assets/service-drain.jpg",
     href: "/services/drain-cleaning"
   },
   {
@@ -44,6 +46,7 @@ export const services = [
       "Gas and electric models"
     ],
     icon: Flame,
+    image: "/assets/service-waterheater.jpg",
     href: "/services/water-heaters"
   },
   {
@@ -59,6 +62,7 @@ export const services = [
       "Pinpoint accuracy"
     ],
     icon: Search,
+    image: "/assets/service-leak.jpg",
     href: "/services/leak-detection"
   },
   {
@@ -74,6 +78,7 @@ export const services = [
       "Accessibility modifications"
     ],
     icon: Bath,
+    image: "/assets/hero-bathroom.jpg",
     href: "/services/bathroom"
   },
   {
@@ -89,6 +94,7 @@ export const services = [
       "Preventative maintenance contracts"
     ],
     icon: Building2,
+    image: "/assets/service-commercial.jpg",
     href: "/services/commercial"
   },
   {
@@ -104,6 +110,7 @@ export const services = [
       "Lifetime warranty on piping"
     ],
     icon: Hammer,
+    image: "/assets/service-repiping.jpg",
     href: "/services/repiping"
   },
   {
@@ -119,6 +126,7 @@ export const services = [
       "Main line replacement"
     ],
     icon: Wrench,
+    image: "/assets/service-sewer.jpg",
     href: "/services/sewer"
   }
 ];

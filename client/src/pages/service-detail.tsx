@@ -19,7 +19,14 @@ export default function ServiceDetail() {
     <div className="flex flex-col w-full">
       {/* Hero */}
       <div className="relative bg-primary py-20 overflow-hidden">
-        <div className="absolute inset-0 bg-black/10"></div>
+        <div className="absolute inset-0">
+          <img 
+            src={service.image} 
+            alt={service.title} 
+            className="w-full h-full object-cover opacity-20"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/60" />
+        </div>
         <div className="container relative z-10 px-4 md:px-8">
           <div className="flex flex-col md:flex-row gap-8 items-center">
             <div className="flex-1">

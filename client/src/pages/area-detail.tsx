@@ -81,7 +81,10 @@ export default function AreaDetail() {
           <div className="bg-white rounded-3xl p-2 shadow-xl border border-border/50">
             {/* Placeholder for a map - static image style */}
             <div className="aspect-video md:aspect-square bg-blue-50 rounded-2xl overflow-hidden relative flex items-center justify-center">
-               <div className="absolute inset-0 bg-[url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Dallas_Skyline_at_Night.jpg/640px-Dallas_Skyline_at_Night.jpg')] bg-cover bg-center opacity-10 grayscale"></div>
+               <div className="absolute inset-0">
+                 <img src="/assets/about-van.jpg" alt="Our Service Van" className="w-full h-full object-cover opacity-20 grayscale" />
+                 <div className="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
+               </div>
                <div className="relative z-10 text-center p-6">
                  <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg mx-auto mb-4">
                    <MapPin className="h-8 w-8 text-accent animate-bounce" />

@@ -24,6 +24,13 @@ export default function Services() {
               <a className="block h-full group">
                 <Card className="h-full border-border/60 hover:shadow-lg transition-all duration-300 hover:border-accent/50 overflow-hidden">
                   <div className="h-1 bg-transparent group-hover:bg-accent transition-colors duration-300" />
+                  <div className="aspect-video w-full overflow-hidden">
+                    <img 
+                      src={service.image} 
+                      alt={service.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
                   <CardHeader>
                     <div className="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors duration-300">
                       <service.icon className="h-6 w-6 text-primary group-hover:text-white transition-colors duration-300" />
